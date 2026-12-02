@@ -1,0 +1,1 @@
+{"health": {"OR": {"last_ok": 1795643145, "fails": 2, "alerted": false}}, "funnel": {}, "last_report": 1796251436, "tg_offset": 49138000}
